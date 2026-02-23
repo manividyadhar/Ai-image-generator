@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Jewelry</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= HERO SECTION ================= -->
+<section id="home" class="section active">
+    <div class="hero">
+        <h1>AI Jewelry</h1>
+        <h2>Virtual Try-On Experience</h2>
+        <p>
+            Experience luxury jewelry like never before.
+            Upload your photo and see how our AI seamlessly places jewelry on you
+            with realistic blending and shadows.
+        </p>
+        <button class="btn" onclick="showUpload()">Try Now</button>
+    </div>
+</section>
+
+<!-- ================= UPLOAD SECTION ================= -->
+<section id="upload" class="section">
+    <h2 class="title">Your Photo & Jewelry</h2>
+
+    <div class="container">
+        <div class="card">
+            <h3>Your Photo</h3>
+            <img src="images/human.jpg" alt="Human Image">
+        </div>
+
+        <div class="card">
+            <h3>Jewelry</h3>
+            <img src="images/jewelry.jpg" alt="Jewelry Image">
+        </div>
+    </div>
+
+    <div class="btn-group">
+        <button class="btn secondary" onclick="goHome()">Back</button>
+        <button class="btn" onclick="showResult()">Generate</button>
+    </div>
+</section>
+
+<!-- ================= RESULT SECTION ================= -->
+<section id="result" class="section">
+    <h2 class="title">Generated Result</h2>
+
+    <div class="result-box">
+        <img src="images/result.jpg" alt="Final Result">
+    </div>
+
+    <div class="btn-group">
+        <button class="btn secondary" onclick="goUpload()">Back</button>
+        <button class="btn" onclick="goHome()">Home</button>
+    </div>
+</section>
+
+<!-- JS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
